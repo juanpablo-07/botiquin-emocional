@@ -1,0 +1,642 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg-page: #fafbfc;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --primary-gradient: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    --accent-teal: #0d9488;
+    
+    /* Paleta Emocional Refinada (Tonos Pasteles Profesionales) */
+    --anxiety-color: #3b82f6;
+    --sadness-color: #8b5cf6;
+    --anger-color: #ef4444;
+    --gold-color: #f59e0b;
+    --green-color: #10b981;
+    --slate-color: #64748b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.7;
+    padding-top: 80px;
+    /* Sutil patrón de fondo para dar textura profesional */
+    background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+/* ==========================================
+   2. NAVBAR ESTILO INTERACTIVO (GLASSMORPHISM)
+   ========================================== */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px); /* Efecto difuminado premium */
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+    display: flex;
+    align-items: center;
+    z-index: 2000;
+    transition: all 0.3s ease;
+}
+
+.nav-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.25rem;
+    color: #0f172a;
+}
+
+.logo-text strong {
+    color: var(--accent-teal);
+}
+
+.nav-links {
+    display: flex;
+    gap: 12px;
+    list-style: none;
+}
+
+.nav-btn {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.25s ease;
+}
+
+.nav-btn:hover {
+    color: #0f172a;
+    background-color: #f1f5f9;
+}
+
+/* Botón activo o resaltado del menú */
+.active-btn {
+    background-color: #e0f2fe;
+    color: #0369a1;
+}
+.active-btn:hover {
+    background-color: #bae6fd;
+    color: #0369a1;
+}
+
+/* ==========================================
+   3. HERO HEADER (PORTADA DE IMPACTO)
+   ========================================== */
+.hero-header {
+    background: var(--primary-gradient);
+    color: white;
+    padding: 100px 24px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.main-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 6px 16px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.hero-header h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+.hero-header h1 span {
+    color: #38bdf8;
+}
+
+.hero-header p {
+    font-size: 1.2rem;
+    color: #94a3b8;
+    margin-bottom: 35px;
+    font-weight: 400;
+}
+
+.hero-cta {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #38bdf8;
+    color: #0f172a;
+    font-weight: 700;
+    padding: 14px 32px;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(56, 189, 248, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(56, 189, 248, 0.6);
+}
+
+/* ==========================================
+   4. TÍTULOS DE SECCIÓN
+   ========================================== */
+.diagnostic-section, .kit-section {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 24px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-badge {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--anxiety-color);
+    text-transform: uppercase;
+    background-color: #eff6ff;
+    padding: 4px 12px;
+    border-radius: 6px;
+}
+.badge-alt {
+    color: var(--accent-teal);
+    background-color: #f0fdfa;
+}
+
+.section-title h2 {
+    font-size: 2.2rem;
+    color: #0f172a;
+    margin-top: 10px;
+    font-weight: 700;
+}
+
+.section-title p {
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 12px auto 0;
+    font-size: 1.05rem;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 32px;
+}
+
+/* ==========================================
+   5. INTERFAZ DE TARJETAS EMOCIONALES (FASE 1)
+   ========================================== */
+.info-card {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02), 0 10px 15px -3px rgba(0,0,0,0.03);
+    border: 1px solid #f1f5f9;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 25px -5px rgba(0,0,0,0.05), 0 10px 10px -5px rgba(0,0,0,0.03);
+}
+
+.card-tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+}
+
+.anxiety-info .card-tag { background: #eff6ff; color: var(--anxiety-color); }
+.sadness-info .card-tag { background: #f5f3ff; color: var(--sadness-color); }
+.anger-info .card-tag { background: #fef2f2; color: var(--anger-color); }
+
+.info-card h3 {
+    font-size: 1.6rem;
+    color: #0f172a;
+    margin-bottom: 12px;
+}
+
+.em-definition {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+}
+
+.symptoms-box {
+    background-color: #f8fafc;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.symptoms-box h4 {
+    font-size: 0.9rem;
+    color: #334155;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.symptoms-box ul {
+    list-style: none;
+}
+
+.symptoms-box ul li {
+    font-size: 0.9rem;
+    color: #475569;
+    margin-bottom: 8px;
+    padding-left: 18px;
+    position: relative;
+}
+
+.symptoms-box ul li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: var(--text-muted);
+}
+
+/* ==========================================
+   6. INTERFAZ DE HERRAMIENTAS / OBJETOS (FASE 2)
+   ========================================== */
+.kit-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02), 0 10px 15px -3px rgba(0,0,0,0.03);
+    border: 1px solid #f1f5f9;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+}
+
+.kit-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 25px 50px -12px rgba(0,0,0,0.08);
+}
+
+/* Contenedor multimedia refinado */
+.card-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background-color: #f1f5f9;
+}
+
+.object-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.95);
+    transition: transform 0.5s ease, filter 0.3s ease;
+}
+
+/* Animación de zoom en la imagen al posar el mouse */
+.kit-card:hover .object-img {
+    transform: scale(1.05);
+    filter: brightness(1);
+}
+
+.card-emoji-overlay {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(4px);
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    z-index: 10;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.card-body {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.kit-card h3 {
+    font-size: 1.4rem;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.purpose-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 16px;
+}
+
+.object-explanation {
+    font-size: 0.95rem;
+    color: #475569;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.use-instructions {
+    background-color: #f0fdf4;
+    border: 1px solid #dcfce7;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 0.88rem;
+    color: #14532d;
+}
+
+/* Indicadores estéticos de color superior en tarjetas */
+.decoration-blue { border-top: 4px solid var(--anxiety-color); }
+.decoration-purple { border-top: 4px solid var(--sadness-color); }
+.decoration-gold { border-top: 4px solid var(--gold-color); }
+.decoration-red { border-top: 4px solid var(--anger-color); }
+.decoration-dark { border-top: 4px solid #0f172a; }
+.decoration-green { border-top: 4px solid var(--green-color); }
+.decoration-soft { border-top: 4px solid var(--slate-color); }
+
+/* ==========================================
+   7. FOOTER REDISEÑADO
+   ========================================== */
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    padding: 40px 24px;
+    margin-top: 100px;
+    border-top: 1px solid #1e293b;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+}
+
+.footer-copyright {
+    font-size: 0.88rem;
+}
+
+.footer-team {
+    font-size: 0.95rem;
+}
+
+.footer-team strong {
+    color: #f8fafc;
+}
+
+/* Ajustes Responsivos para Celulares */
+@media (max-width: 768px) {
+    .hero-header h1 { font-size: 2.4rem; }
+    .navbar { padding: 0 16px; }
+    .nav-links { display: none; } /* Oculta enlaces secundarios en móviles pequeños por simplicidad */
+}/* ==========================================
+   8. ESTILOS FASE 3: INFOGRAFÍA
+   ========================================== */
+.infographic-section {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 24px;
+}
+
+.infographic-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    padding: 30px;
+    border-radius: 24px;
+    border: 1px solid #f1f5f9;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02), 0 10px 15px -3px rgba(0,0,0,0.03);
+}
+
+.infographic-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 900px; /* Evita que se haga gigantesca y pierda calidad */
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #f8fafc;
+    border: 2px dashed #cbd5e1; /* Marco estético indicativo */
+}
+
+.info-img-file {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.infographic-placeholder-text {
+    padding: 20px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    background: #f8fafc;
+}
+
+/* ==========================================
+   9. ESTILOS FASE 4: ARTÍCULO DE OPINIÓN
+   ========================================== */
+.opinion-section {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 24px;
+}
+
+.opinion-article-card {
+    background: white;
+    border-radius: 24px;
+    padding: 40px;
+    border: 1px solid #f1f5f9;
+    box-shadow: 0 10px 25px -5px rgba(0,0,0,0.02), 0 8px 10px -5px rgba(0,0,0,0.03);
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.article-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+}
+
+.meta-info {
+    display: flex;
+    gap: 15px;
+}
+
+.article-author strong {
+    color: #0f172a;
+}
+
+.article-main-title {
+    font-size: 2rem;
+    color: #0f172a;
+    line-height: 1.3;
+    margin-bottom: 24px;
+    font-weight: 700;
+}
+
+.article-body-content p {
+    font-size: 1.05rem;
+    color: #334155;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Párrafo de introducción destacado */
+.article-body-content .article-lead {
+    font-size: 1.15rem;
+    color: #1e293b;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+/* Cita textual interactiva dentro del artículo */
+.article-body-content blockquote {
+    border-left: 4px solid var(--accent-teal);
+    padding: 16px 24px;
+    margin: 30px 0;
+    background-color: #f0fdfa;
+    border-radius: 0 12px 12px 0;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #0f766e;
+    font-weight: 500;
+}
+
+/* Ajustes para pantallas de celulares */
+@media (max-width: 768px) {
+    .opinion-article-card { padding: 24px; }
+    .article-main-title { font-size: 1.6rem; }
+    .article-meta { flex-direction: column; align-items: flex-start; gap: 8px; }
+}/* ==========================================
+   10. ESTILOS EXTRAS PARA EL NUEVO ARTÍCULO JURÍDICO
+   ========================================== */
+.article-body-content h4 {
+    font-size: 1.3rem;
+    color: #0f172a;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.legal-quote-box {
+    background-color: #f8fafc;
+    border-left: 4px solid #3b82f6;
+    padding: 18px;
+    border-radius: 4px 12px 12px 4px;
+    margin: 20px 0;
+}
+
+.legal-quote-box strong {
+    font-size: 0.95rem;
+    color: #1e3a8a;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.legal-quote-box p {
+    font-style: italic;
+    color: #334155;
+    margin-bottom: 0 !important;
+}
+
+/* Tabla Comparativa Premium */
+.table-responsive-container {
+    width: 100%;
+    overflow-x: auto; /* Permite scroll horizontal en pantallas móviles */
+    margin: 30px 0;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.legal-comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+.legal-comparison-table th {
+    background-color: #1e293b;
+    color: white;
+    padding: 14px 18px;
+    font-weight: 600;
+}
+
+.legal-comparison-table td {
+    padding: 18px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    vertical-align: top;
+    line-height: 1.6;
+}
+
+/* Filas alternas de color para facilitar la lectura */
+.legal-comparison-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.legal-comparison-table td strong {
+    color: #0f172a;
+}
